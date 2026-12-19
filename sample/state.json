@@ -1,0 +1,16 @@
+{
+  "positions": {
+    "BTCUSDT": {
+      "entry_price": 47003.27,
+      "opened_seq": 1
+    },
+    "ETHUSDT": {
+      "entry_price": 1556.37,
+      "opened_seq": 2
+    },
+    "SOLUSDT": {
+      "entry_price": 59.77,
+      "opened_seq": 3
+    }
+  }
+}

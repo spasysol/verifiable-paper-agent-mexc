@@ -1,0 +1,10 @@
+#1 BTCUSDT price=47003.27 decision=PAPER_LONG hash=da1d8d6cbc9ce939... reasons=all filters passed: liquidity, spread, price>SMA10>SMA30
+#2 ETHUSDT price=1556.37 decision=PAPER_LONG hash=ec513e2bae0fddd5... reasons=all filters passed: liquidity, spread, price>SMA10>SMA30
+#3 SOLUSDT price=59.77 decision=PAPER_LONG hash=1f983b0e10271a7a... reasons=all filters passed: liquidity, spread, price>SMA10>SMA30
+#4 MXUSDT price=1.4138 decision=NO_TRADE hash=b0c833ac1012309e... reasons=liquidity filter: quoteVolume 908150.59 < 1000000; trend filter: need price > SMA10 > SMA30
+Wrote 4 receipts to sample/receipts.jsonl; chain head b0c833ac1012309e...
+#5 BTCUSDT price=47000.0 decision=PAPER_HOLD hash=ca32f866188d1d75... reasons=position open, no exit rule triggered
+#6 ETHUSDT price=1556.37 decision=PAPER_HOLD hash=6ca00a540c85e034... reasons=position open, no exit rule triggered
+#7 SOLUSDT price=59.78 decision=PAPER_HOLD hash=62cc3d522ceec39c... reasons=position open, no exit rule triggered
+#8 MXUSDT price=1.4138 decision=NO_TRADE hash=3dec8018aecf349d... reasons=liquidity filter: quoteVolume 908150.59 < 1000000; trend filter: need price > SMA10 > SMA30
+Wrote 4 receipts to sample/receipts.jsonl; chain head 3dec8018aecf349d...
